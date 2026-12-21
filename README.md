@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Rudra Patel</h1>
 <h3 align="center">Full-Stack Developer</h3>
 
-- 💼 I’m currently working as a **Full-Stack Developer at Electrosine Technologies**
+- 💼 I have 1 yoe as a **Full-Stack Developer at Electrosine Technologies**
 
 - 🛠️ Working with **Go, Rust, React, TypeScript, Tauri, PostgreSQL & Docker**
 
